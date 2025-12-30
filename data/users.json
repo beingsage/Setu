@@ -1,0 +1,44 @@
+[
+  {
+    "id": "U-1766841102899",
+    "name": "sujal",
+    "email": "srisujal80970@gmail.com",
+    "password": "sui",
+    "role": "employer",
+    "company": "new new"
+  },
+  {
+    "id": "U-1767051290585",
+    "name": "topi",
+    "email": "tamillanguage@gmail.com",
+    "password": "tmkc3BAAR",
+    "role": "employer",
+    "company": "tofee"
+  },
+  {
+    "id": "U-1767058919177",
+    "name": "Sujal Srivastava",
+    "email": "srisujal8090@gmail.com",
+    "password": "8090",
+    "role": "employer",
+    "company": "sujalworks"
+  },
+  {
+    "id": "U-1767060797280",
+    "email": "demo+test@example.com",
+    "password": "pass",
+    "name": "Demo Test"
+  },
+  {
+    "id": "U-1767060917848",
+    "email": "sris",
+    "password": "demo-pass",
+    "name": "sujal"
+  },
+  {
+    "id": "U-1767061088604",
+    "email": "srisri@gmail.com3",
+    "password": "demo-pass",
+    "name": "names"
+  }
+]

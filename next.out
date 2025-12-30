@@ -1,0 +1,13 @@
+nohup: ignoring input
+
+> securegig-enterprise-panel@0.1.0 dev
+> next dev
+
+   ▲ Next.js 16.0.7 (Turbopack)
+   - Local:         http://localhost:3000
+   - Network:       http://192.168.1.7:3000
+
+ ✓ Starting...
+ ✓ Ready in 1786ms
+ ○ Compiling /enterprise/complaints ...
+ GET /enterprise/complaints 200 in 5.2s (compile: 4.8s, render: 342ms)

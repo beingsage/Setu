@@ -1,0 +1,771 @@
+
+> securegig-enterprise-backend@0.1.0 dev
+> ts-node-dev --respawn --transpile-only src/index.ts
+
+[INFO] 19:57:11 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.2, typescript ver. 5.9.3)
+MongoDB connection failed — falling back to in-memory DB MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at _handleConnectionErrors (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/mongoose/lib/connection.js:816:11)
+    at NativeConnection.openUri (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/mongoose/lib/connection.js:791:11)
+    at start (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts:28:5) {
+  reason: TopologyDescription {
+    type: 'Unknown',
+    servers: Map(1) { 'localhost:27017' => [ServerDescription] },
+    stale: false,
+    compatible: true,
+    heartbeatFrequencyMS: 10000,
+    localThresholdMS: 15,
+    setName: null,
+    maxElectionId: null,
+    maxSetVersion: null,
+    commonWireVersion: 0,
+    logicalSessionTimeoutMinutes: null
+  },
+  code: undefined
+}
+Backend listening on http://localhost:4000
+[0mGET /api/enterprise/complaints/CMP-1001/timeline [32m200[0m 4.482 ms - 15[0m
+[INFO] 20:00:28 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts has been modified
+MongoDB connection failed — falling back to in-memory DB MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at _handleConnectionErrors (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/mongoose/lib/connection.js:816:11)
+    at NativeConnection.openUri (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/mongoose/lib/connection.js:791:11)
+    at start (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts:28:5) {
+  reason: TopologyDescription {
+    type: 'Unknown',
+    servers: Map(1) { 'localhost:27017' => [ServerDescription] },
+    stale: false,
+    compatible: true,
+    heartbeatFrequencyMS: 10000,
+    localThresholdMS: 15,
+    setName: null,
+    maxElectionId: null,
+    maxSetVersion: null,
+    commonWireVersion: 0,
+    logicalSessionTimeoutMinutes: null
+  },
+  code: undefined
+}
+Backend listening on http://localhost:4000
+[INFO] 20:01:10 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts has been modified
+ReferenceError: getAudit is not defined
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts:9:26)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+    at Module._compile (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/source-map-support/source-map-support.js:568:25)
+    at Module.m._compile (/tmp/ts-node-dev-hook-8946309351250668.js:69:33)
+    at node:internal/modules/cjs/loader:1820:10
+    at require.extensions..jsx.require.extensions..js (/tmp/ts-node-dev-hook-8946309351250668.js:114:20)
+    at require.extensions.<computed> (/tmp/ts-node-dev-hook-8946309351250668.js:71:20)
+    at Object.nodeDevHook [as .ts] (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Function._load (node:internal/modules/cjs/loader:1246:12)
+[ERROR] 20:01:11 ReferenceError: getAudit is not defined
+[INFO] 20:05:05 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts has been modified
+ReferenceError: getAudit is not defined
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts:9:26)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+    at Module._compile (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/source-map-support/source-map-support.js:568:25)
+    at Module.m._compile (/tmp/ts-node-dev-hook-8946309351250668.js:69:33)
+    at node:internal/modules/cjs/loader:1820:10
+    at require.extensions..jsx.require.extensions..js (/tmp/ts-node-dev-hook-8946309351250668.js:114:20)
+    at require.extensions.<computed> (/tmp/ts-node-dev-hook-8946309351250668.js:71:20)
+    at Object.nodeDevHook [as .ts] (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Function._load (node:internal/modules/cjs/loader:1246:12)
+[ERROR] 20:05:06 ReferenceError: getAudit is not defined
+[INFO] 20:13:16 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts has been modified
+ReferenceError: getAudit is not defined
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts:9:26)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+    at Module._compile (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/source-map-support/source-map-support.js:568:25)
+    at Module.m._compile (/tmp/ts-node-dev-hook-8946309351250668.js:69:33)
+    at node:internal/modules/cjs/loader:1820:10
+    at require.extensions..jsx.require.extensions..js (/tmp/ts-node-dev-hook-8946309351250668.js:114:20)
+    at require.extensions.<computed> (/tmp/ts-node-dev-hook-8946309351250668.js:71:20)
+    at Object.nodeDevHook [as .ts] (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Function._load (node:internal/modules/cjs/loader:1246:12)
+[ERROR] 20:13:17 ReferenceError: getAudit is not defined
+[INFO] 20:14:07 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts has been modified
+ReferenceError: getAudit is not defined
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts:9:26)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+    at Module._compile (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/source-map-support/source-map-support.js:568:25)
+    at Module.m._compile (/tmp/ts-node-dev-hook-8946309351250668.js:69:33)
+    at node:internal/modules/cjs/loader:1820:10
+    at require.extensions..jsx.require.extensions..js (/tmp/ts-node-dev-hook-8946309351250668.js:114:20)
+    at require.extensions.<computed> (/tmp/ts-node-dev-hook-8946309351250668.js:71:20)
+    at Object.nodeDevHook [as .ts] (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Function._load (node:internal/modules/cjs/loader:1246:12)
+[ERROR] 20:14:08 ReferenceError: getAudit is not defined
+[INFO] 20:16:40 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts has been modified
+ReferenceError: getAudit is not defined
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts:9:26)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+    at Module._compile (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/source-map-support/source-map-support.js:568:25)
+    at Module.m._compile (/tmp/ts-node-dev-hook-8946309351250668.js:69:33)
+    at node:internal/modules/cjs/loader:1820:10
+    at require.extensions..jsx.require.extensions..js (/tmp/ts-node-dev-hook-8946309351250668.js:114:20)
+    at require.extensions.<computed> (/tmp/ts-node-dev-hook-8946309351250668.js:71:20)
+    at Object.nodeDevHook [as .ts] (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Function._load (node:internal/modules/cjs/loader:1246:12)
+[ERROR] 20:16:41 ReferenceError: getAudit is not defined
+[INFO] 20:21:37 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts has been modified
+ReferenceError: getAudit is not defined
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts:9:26)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+    at Module._compile (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/source-map-support/source-map-support.js:568:25)
+    at Module.m._compile (/tmp/ts-node-dev-hook-8946309351250668.js:69:33)
+    at node:internal/modules/cjs/loader:1820:10
+    at require.extensions..jsx.require.extensions..js (/tmp/ts-node-dev-hook-8946309351250668.js:114:20)
+    at require.extensions.<computed> (/tmp/ts-node-dev-hook-8946309351250668.js:71:20)
+    at Object.nodeDevHook [as .ts] (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Function._load (node:internal/modules/cjs/loader:1246:12)
+[ERROR] 20:21:38 ReferenceError: getAudit is not defined
+[INFO] 20:22:29 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts has been modified
+ReferenceError: getAudit is not defined
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts:9:26)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+    at Module._compile (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/source-map-support/source-map-support.js:568:25)
+    at Module.m._compile (/tmp/ts-node-dev-hook-8946309351250668.js:69:33)
+    at node:internal/modules/cjs/loader:1820:10
+    at require.extensions..jsx.require.extensions..js (/tmp/ts-node-dev-hook-8946309351250668.js:114:20)
+    at require.extensions.<computed> (/tmp/ts-node-dev-hook-8946309351250668.js:71:20)
+    at Object.nodeDevHook [as .ts] (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Function._load (node:internal/modules/cjs/loader:1246:12)
+[ERROR] 20:22:30 ReferenceError: getAudit is not defined
+[INFO] 20:23:18 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts has been modified
+ReferenceError: getAudit is not defined
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts:9:26)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+    at Module._compile (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/source-map-support/source-map-support.js:568:25)
+    at Module.m._compile (/tmp/ts-node-dev-hook-8946309351250668.js:69:33)
+    at node:internal/modules/cjs/loader:1820:10
+    at require.extensions..jsx.require.extensions..js (/tmp/ts-node-dev-hook-8946309351250668.js:114:20)
+    at require.extensions.<computed> (/tmp/ts-node-dev-hook-8946309351250668.js:71:20)
+    at Object.nodeDevHook [as .ts] (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Function._load (node:internal/modules/cjs/loader:1246:12)
+[ERROR] 20:23:19 ReferenceError: getAudit is not defined
+[INFO] 20:26:43 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts has been modified
+ReferenceError: getAudit is not defined
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts:9:26)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+    at Module._compile (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/source-map-support/source-map-support.js:568:25)
+    at Module.m._compile (/tmp/ts-node-dev-hook-8946309351250668.js:69:33)
+    at node:internal/modules/cjs/loader:1820:10
+    at require.extensions..jsx.require.extensions..js (/tmp/ts-node-dev-hook-8946309351250668.js:114:20)
+    at require.extensions.<computed> (/tmp/ts-node-dev-hook-8946309351250668.js:71:20)
+    at Object.nodeDevHook [as .ts] (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Function._load (node:internal/modules/cjs/loader:1246:12)
+[ERROR] 20:26:44 ReferenceError: getAudit is not defined
+[INFO] 20:26:47 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts has been modified
+ReferenceError: getAudit is not defined
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts:9:26)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+    at Module._compile (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/source-map-support/source-map-support.js:568:25)
+    at Module.m._compile (/tmp/ts-node-dev-hook-8946309351250668.js:69:33)
+    at node:internal/modules/cjs/loader:1820:10
+    at require.extensions..jsx.require.extensions..js (/tmp/ts-node-dev-hook-8946309351250668.js:114:20)
+    at require.extensions.<computed> (/tmp/ts-node-dev-hook-8946309351250668.js:71:20)
+    at Object.nodeDevHook [as .ts] (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Function._load (node:internal/modules/cjs/loader:1246:12)
+[ERROR] 20:26:48 ReferenceError: getAudit is not defined
+[INFO] 20:26:50 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts has been modified
+ReferenceError: getAudit is not defined
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts:9:26)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+    at Module._compile (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/source-map-support/source-map-support.js:568:25)
+    at Module.m._compile (/tmp/ts-node-dev-hook-8946309351250668.js:69:33)
+    at node:internal/modules/cjs/loader:1820:10
+    at require.extensions..jsx.require.extensions..js (/tmp/ts-node-dev-hook-8946309351250668.js:114:20)
+    at require.extensions.<computed> (/tmp/ts-node-dev-hook-8946309351250668.js:71:20)
+    at Object.nodeDevHook [as .ts] (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Function._load (node:internal/modules/cjs/loader:1246:12)
+[ERROR] 20:26:50 ReferenceError: getAudit is not defined
+[INFO] 20:27:49 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts has been modified
+ReferenceError: getAudit is not defined
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts:9:26)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+    at Module._compile (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/source-map-support/source-map-support.js:568:25)
+    at Module.m._compile (/tmp/ts-node-dev-hook-8946309351250668.js:69:33)
+    at node:internal/modules/cjs/loader:1820:10
+    at require.extensions..jsx.require.extensions..js (/tmp/ts-node-dev-hook-8946309351250668.js:114:20)
+    at require.extensions.<computed> (/tmp/ts-node-dev-hook-8946309351250668.js:71:20)
+    at Object.nodeDevHook [as .ts] (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Function._load (node:internal/modules/cjs/loader:1246:12)
+[ERROR] 20:27:49 ReferenceError: getAudit is not defined
+[INFO] 20:31:20 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts has been modified
+ReferenceError: getAudit is not defined
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts:9:26)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+    at Module._compile (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/source-map-support/source-map-support.js:568:25)
+    at Module.m._compile (/tmp/ts-node-dev-hook-8946309351250668.js:69:33)
+    at node:internal/modules/cjs/loader:1820:10
+    at require.extensions..jsx.require.extensions..js (/tmp/ts-node-dev-hook-8946309351250668.js:114:20)
+    at require.extensions.<computed> (/tmp/ts-node-dev-hook-8946309351250668.js:71:20)
+    at Object.nodeDevHook [as .ts] (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Function._load (node:internal/modules/cjs/loader:1246:12)
+[ERROR] 20:31:21 ReferenceError: getAudit is not defined
+[INFO] 21:56:55 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/eventBus.ts has been modified
+ReferenceError: getAudit is not defined
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts:9:26)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+    at Module._compile (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/source-map-support/source-map-support.js:568:25)
+    at Module.m._compile (/tmp/ts-node-dev-hook-8946309351250668.js:69:33)
+    at node:internal/modules/cjs/loader:1820:10
+    at require.extensions..jsx.require.extensions..js (/tmp/ts-node-dev-hook-8946309351250668.js:114:20)
+    at require.extensions.<computed> (/tmp/ts-node-dev-hook-8946309351250668.js:71:20)
+    at Object.nodeDevHook [as .ts] (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Function._load (node:internal/modules/cjs/loader:1246:12)
+[ERROR] 21:56:56 ReferenceError: getAudit is not defined
+[INFO] 21:58:50 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts has been modified
+ReferenceError: getAudit is not defined
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts:9:26)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+    at Module._compile (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/source-map-support/source-map-support.js:568:25)
+    at Module.m._compile (/tmp/ts-node-dev-hook-8946309351250668.js:69:33)
+    at node:internal/modules/cjs/loader:1820:10
+    at require.extensions..jsx.require.extensions..js (/tmp/ts-node-dev-hook-8946309351250668.js:114:20)
+    at require.extensions.<computed> (/tmp/ts-node-dev-hook-8946309351250668.js:71:20)
+    at Object.nodeDevHook [as .ts] (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Function._load (node:internal/modules/cjs/loader:1246:12)
+[ERROR] 21:58:51 ReferenceError: getAudit is not defined
+[INFO] 22:02:21 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/eventBus.ts has been modified
+ReferenceError: getAudit is not defined
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts:9:26)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+    at Module._compile (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/source-map-support/source-map-support.js:568:25)
+    at Module.m._compile (/tmp/ts-node-dev-hook-8946309351250668.js:69:33)
+    at node:internal/modules/cjs/loader:1820:10
+    at require.extensions..jsx.require.extensions..js (/tmp/ts-node-dev-hook-8946309351250668.js:114:20)
+    at require.extensions.<computed> (/tmp/ts-node-dev-hook-8946309351250668.js:71:20)
+    at Object.nodeDevHook [as .ts] (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Function._load (node:internal/modules/cjs/loader:1246:12)
+[ERROR] 22:02:22 ReferenceError: getAudit is not defined
+[INFO] 22:09:51 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts has been modified
+ReferenceError: getAudit is not defined
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts:9:26)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+    at Module._compile (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/source-map-support/source-map-support.js:568:25)
+    at Module.m._compile (/tmp/ts-node-dev-hook-8946309351250668.js:69:33)
+    at node:internal/modules/cjs/loader:1820:10
+    at require.extensions..jsx.require.extensions..js (/tmp/ts-node-dev-hook-8946309351250668.js:114:20)
+    at require.extensions.<computed> (/tmp/ts-node-dev-hook-8946309351250668.js:71:20)
+    at Object.nodeDevHook [as .ts] (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Function._load (node:internal/modules/cjs/loader:1246:12)
+[ERROR] 22:09:52 ReferenceError: getAudit is not defined
+[INFO] 22:09:54 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts has been modified
+Error: Cannot find module 'node-fetch'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/policy.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Function._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/policy.ts:1:1)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+[ERROR] 22:09:55 Error: Cannot find module 'node-fetch'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/policy.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+[INFO] 22:12:19 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts has been modified
+Error: Cannot find module 'node-fetch'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/policy.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Function._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/policy.ts:1:1)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+[ERROR] 22:12:20 Error: Cannot find module 'node-fetch'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/policy.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+[INFO] 22:19:30 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts has been modified
+Error: Cannot find module 'node-fetch'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/policy.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Function._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/policy.ts:1:1)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+[ERROR] 22:19:30 Error: Cannot find module 'node-fetch'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/policy.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/complaints.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+[INFO] 22:24:58 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/policy.ts has been modified
+MongoDB connection failed — falling back to in-memory DB MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at _handleConnectionErrors (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/mongoose/lib/connection.js:816:11)
+    at NativeConnection.openUri (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/mongoose/lib/connection.js:791:11)
+    at start (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts:35:5) {
+  reason: TopologyDescription {
+    type: 'Unknown',
+    servers: Map(1) { 'localhost:27017' => [ServerDescription] },
+    stale: false,
+    compatible: true,
+    heartbeatFrequencyMS: 10000,
+    localThresholdMS: 15,
+    setName: null,
+    maxElectionId: null,
+    maxSetVersion: null,
+    commonWireVersion: 0,
+    logicalSessionTimeoutMinutes: null
+  },
+  code: undefined
+}
+Backend listening on http://localhost:4000
+[INFO] 22:28:32 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts has been modified
+MongoDB connection failed — falling back to in-memory DB MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at _handleConnectionErrors (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/mongoose/lib/connection.js:816:11)
+    at NativeConnection.openUri (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/mongoose/lib/connection.js:791:11)
+    at start (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts:35:5) {
+  reason: TopologyDescription {
+    type: 'Unknown',
+    servers: Map(1) { 'localhost:27017' => [ServerDescription] },
+    stale: false,
+    compatible: true,
+    heartbeatFrequencyMS: 10000,
+    localThresholdMS: 15,
+    setName: null,
+    maxElectionId: null,
+    maxSetVersion: null,
+    commonWireVersion: 0,
+    logicalSessionTimeoutMinutes: null
+  },
+  code: undefined
+}
+Backend listening on http://localhost:4000
+[INFO] 22:33:07 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts has been modified
+MongoDB connection failed — falling back to in-memory DB MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at _handleConnectionErrors (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/mongoose/lib/connection.js:816:11)
+    at NativeConnection.openUri (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/mongoose/lib/connection.js:791:11)
+    at start (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts:35:5) {
+  reason: TopologyDescription {
+    type: 'Unknown',
+    servers: Map(1) { 'localhost:27017' => [ServerDescription] },
+    stale: false,
+    compatible: true,
+    heartbeatFrequencyMS: 10000,
+    localThresholdMS: 15,
+    setName: null,
+    maxElectionId: null,
+    maxSetVersion: null,
+    commonWireVersion: 0,
+    logicalSessionTimeoutMinutes: null
+  },
+  code: undefined
+}
+Backend listening on http://localhost:4000
+[INFO] 22:45:53 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts has been modified
+MongoDB connection failed — falling back to in-memory DB MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at _handleConnectionErrors (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/.pnpm/mongoose@7.8.8/node_modules/mongoose/lib/connection.js:816:11)
+    at NativeConnection.openUri (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/.pnpm/mongoose@7.8.8/node_modules/mongoose/lib/connection.js:791:11)
+    at start (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts:35:5) {
+  reason: TopologyDescription {
+    type: 'Unknown',
+    servers: Map(1) { 'localhost:27017' => [ServerDescription] },
+    stale: false,
+    compatible: true,
+    heartbeatFrequencyMS: 10000,
+    localThresholdMS: 15,
+    setName: null,
+    maxElectionId: null,
+    maxSetVersion: null,
+    commonWireVersion: 0,
+    logicalSessionTimeoutMinutes: null
+  },
+  code: undefined
+}
+Backend listening on http://localhost:4000
+[INFO] 22:47:33 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts has been modified
+MongoDB connection failed — falling back to in-memory DB MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at _handleConnectionErrors (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/.pnpm/mongoose@7.8.8/node_modules/mongoose/lib/connection.js:816:11)
+    at NativeConnection.openUri (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/.pnpm/mongoose@7.8.8/node_modules/mongoose/lib/connection.js:791:11)
+    at start (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts:35:5) {
+  reason: TopologyDescription {
+    type: 'Unknown',
+    servers: Map(1) { 'localhost:27017' => [ServerDescription] },
+    stale: false,
+    compatible: true,
+    heartbeatFrequencyMS: 10000,
+    localThresholdMS: 15,
+    setName: null,
+    maxElectionId: null,
+    maxSetVersion: null,
+    commonWireVersion: 0,
+    logicalSessionTimeoutMinutes: null
+  },
+  code: undefined
+}
+Backend listening on http://localhost:4000
+[INFO] 22:57:20 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts has been modified
+MongoDB connection failed — falling back to in-memory DB MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at _handleConnectionErrors (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/.pnpm/mongoose@7.8.8/node_modules/mongoose/lib/connection.js:816:11)
+    at NativeConnection.openUri (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/.pnpm/mongoose@7.8.8/node_modules/mongoose/lib/connection.js:791:11)
+    at start (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts:35:5) {
+  reason: TopologyDescription {
+    type: 'Unknown',
+    servers: Map(1) { 'localhost:27017' => [ServerDescription] },
+    stale: false,
+    compatible: true,
+    heartbeatFrequencyMS: 10000,
+    localThresholdMS: 15,
+    setName: null,
+    maxElectionId: null,
+    maxSetVersion: null,
+    commonWireVersion: 0,
+    logicalSessionTimeoutMinutes: null
+  },
+  code: undefined
+}
+Backend listening on http://localhost:4000
+[INFO] 22:58:07 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts has been modified
+MongoDB connection failed — falling back to in-memory DB MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at _handleConnectionErrors (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/.pnpm/mongoose@7.8.8/node_modules/mongoose/lib/connection.js:816:11)
+    at NativeConnection.openUri (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/.pnpm/mongoose@7.8.8/node_modules/mongoose/lib/connection.js:791:11)
+    at start (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts:35:5) {
+  reason: TopologyDescription {
+    type: 'Unknown',
+    servers: Map(1) { 'localhost:27017' => [ServerDescription] },
+    stale: false,
+    compatible: true,
+    heartbeatFrequencyMS: 10000,
+    localThresholdMS: 15,
+    setName: null,
+    maxElectionId: null,
+    maxSetVersion: null,
+    commonWireVersion: 0,
+    logicalSessionTimeoutMinutes: null
+  },
+  code: undefined
+}
+Backend listening on http://localhost:4000
+[INFO] 22:59:44 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts has been modified
+[INFO] 23:00:00 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts has been modified
+MongoDB connection failed — falling back to in-memory DB MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at _handleConnectionErrors (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/.pnpm/mongoose@7.8.8/node_modules/mongoose/lib/connection.js:816:11)
+    at NativeConnection.openUri (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/node_modules/.pnpm/mongoose@7.8.8/node_modules/mongoose/lib/connection.js:791:11)
+    at start (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts:35:5) {
+  reason: TopologyDescription {
+    type: 'Unknown',
+    servers: Map(1) { 'localhost:27017' => [ServerDescription] },
+    stale: false,
+    compatible: true,
+    heartbeatFrequencyMS: 10000,
+    localThresholdMS: 15,
+    setName: null,
+    maxElectionId: null,
+    maxSetVersion: null,
+    commonWireVersion: 0,
+    logicalSessionTimeoutMinutes: null
+  },
+  code: undefined
+}
+Backend listening on http://localhost:4000
+[INFO] 23:12:42 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/eventBus.ts has been modified
+[INFO] 23:13:08 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts has been modified
+Error: Cannot find module 'kafkajs'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/kafkaConsumer.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Function._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/kafkaConsumer.ts:1:1)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+[ERROR] 23:13:09 Error: Cannot find module 'kafkajs'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/kafkaConsumer.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+[INFO] 23:14:03 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts has been modified
+Error: Cannot find module 'axios'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/lea.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Function._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/lea.ts:2:1)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+[ERROR] 23:14:04 Error: Cannot find module 'axios'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/lea.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+[INFO] 23:14:24 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts has been modified
+Error: Cannot find module 'axios'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/lea.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Function._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/lea.ts:2:1)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+[ERROR] 23:14:25 Error: Cannot find module 'axios'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/lea.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+[INFO] 23:15:04 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/analytics.ts has been modified
+Error: Cannot find module 'ioredis'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Function._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts:1:1)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+[ERROR] 23:15:05 Error: Cannot find module 'ioredis'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+[INFO] 23:15:34 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts has been modified
+Error: Cannot find module 'ioredis'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Function._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts:1:1)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+[ERROR] 23:15:35 Error: Cannot find module 'ioredis'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+[INFO] 23:22:48 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/analytics.ts has been modified
+Error: Cannot find module 'ioredis'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Function._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts:1:1)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+[ERROR] 23:22:49 Error: Cannot find module 'ioredis'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+[INFO] 23:23:00 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts has been modified
+Error: Cannot find module 'ioredis'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Function._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts:1:1)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+[ERROR] 23:23:01 Error: Cannot find module 'ioredis'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+[INFO] 23:23:22 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts has been modified
+Error: Cannot find module 'ioredis'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Function._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts:1:1)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+[ERROR] 23:23:23 Error: Cannot find module 'ioredis'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+[INFO] 23:23:31 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/analytics.ts has been modified
+Error: Cannot find module 'ioredis'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Function._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts:1:1)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+[ERROR] 23:23:32 Error: Cannot find module 'ioredis'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+[INFO] 23:24:03 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts has been modified
+Error: Cannot find module 'ioredis'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Function._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts:1:1)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+[ERROR] 23:24:04 Error: Cannot find module 'ioredis'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+[INFO] 23:24:53 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/policy.ts has been modified
+Error: Cannot find module 'ioredis'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Function._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts:1:1)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+[ERROR] 23:24:54 Error: Cannot find module 'ioredis'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+[INFO] 23:25:34 Restarting: /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/complaints.ts has been modified
+Error: Cannot find module 'ioredis'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Function._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts:1:1)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1688:14)
+[ERROR] 23:25:35 Error: Cannot find module 'ioredis'
+Require stack:
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/lib/redisClient.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/controllers/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/routes/analytics.ts
+- /media/sagesujal/DEV/bytes/SecureGIG/Entreprise Panel/server/src/index.ts

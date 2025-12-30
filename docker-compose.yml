@@ -1,0 +1,76 @@
+version: '3.8'
+services:
+  mongodb:
+    image: mongo:6.0
+    container_name: securegig_mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+  zookeeper:
+    image: bitnami/zookeeper:3
+    container_name: securegig_zookeeper
+    environment:
+      - ALLOW_ANONYMOUS_LOGIN=yes
+    ports:
+      - "2181:2181"
+
+  kafka:
+    image: bitnami/kafka:3
+    container_name: securegig_kafka
+    environment:
+      - KAFKA_BROKER_ID=1
+      - KAFKA_ZOOKEEPER_CONNECT=zookeeper:2181
+      - KAFKA_LISTENERS=PLAINTEXT://:9092
+      - KAFKA_ADVERTISED_LISTENERS=PLAINTEXT://localhost:9092
+      - ALLOW_PLAINTEXT_LISTENER=yes
+    ports:
+      - "9092:9092"
+    depends_on:
+      - zookeeper
+
+  redis:
+    image: redis:7
+    container_name: securegig_redis
+    ports:
+      - "6379:6379"
+
+  clickhouse:
+    image: clickhouse/clickhouse-server:23.6
+    container_name: securegig_clickhouse
+    ports:
+      - "8123:8123"
+      - "9000:9000"
+
+  neo4j:
+    image: neo4j:5
+    container_name: securegig_neo4j
+    environment:
+      - NEO4J_AUTH=neo4j/securegig
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+
+  opa:
+    image: openpolicyagent/opa:latest
+    container_name: securegig_opa
+    command: run --server --set=decision_logs.console=true
+    ports:
+      - "8181:8181"
+
+  lea-mock:
+    image: node:18
+    container_name: securegig_lea
+    working_dir: /app
+    volumes:
+      - ./server/src/lea-mock:/app
+    command: ["node", "index.js"]
+    ports:
+      - "5001:5001"
+    depends_on:
+      - mongodb
+
+volumes:
+  mongo_data:
